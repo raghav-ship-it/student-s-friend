@@ -1,0 +1,19 @@
+.stack-card,
+.full-width-section {
+    background: var(--bg-card);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    transition: var(--transition-medium);
+    animation: fadeInUp 0.6s ease;
+    animation-fill-mode: both;
+    color: var(--card-text-primary);
+    /* Golden text */
+}
+
+.stack-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--border-hover);
+}

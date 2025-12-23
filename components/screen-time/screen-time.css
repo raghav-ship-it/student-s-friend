@@ -1,0 +1,13 @@
+/* ============================================
+   SCREEN TIME ENTRIES
+   ============================================ */
+.screen-time-entry {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    align-items: center;
+}
+
+.screen-time-entry input[type="number"] {
+    max-width: 120px;
+}

@@ -1,0 +1,30 @@
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+    .tracker-container {
+        padding: 4rem 1rem 1rem;
+    }
+
+    .tracker-container h1 {
+        font-size: 2rem;
+    }
+
+    .stacks-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .stack-card,
+    .full-width-section {
+        padding: var(--spacing-lg);
+    }
+
+    .screen-time-entry {
+        flex-direction: column;
+    }
+
+    .screen-time-entry input[type="number"] {
+        max-width: 100%;
+    }
+}
